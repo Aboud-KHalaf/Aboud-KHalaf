@@ -2,157 +2,114 @@
 
 # Aboud Khalaf
 
-**Mobile Software Engineer — Flutter · Kotlin · Jetpack Compose**
+### Mobile Software Engineer · Flutter & Native Android
 
-I design and build scalable, maintainable mobile applications for Android and cross-platform,<br/>
-with a focus on clean architecture, performance and long-term code quality.
+I build offline-first, real-time mobile products, from the Compose or Flutter UI<br/>
+down to the Postgres schema behind it.
 
-<br/>
+Damascus, Syria · Open to mobile engineering roles and collaboration
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aboud-khalaf.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aboud-khalaf-526675388)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/aboud-khalaf-526675388)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@aboud-khalaf)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aboud.khalaf.eng@gmail.com)
 
 </div>
 
-<br/>
+## Highlights
 
-## About
+- **Moatmat, a multi-app EdTech platform:** redesigned the database and migrated it with zero data loss, then built event-driven notifications, live parental monitoring and offline content sync.
+- **Wamd, a news app on Google Play:** built in Flutter, with breaking-news push alerts and 1K+ downloads.
+- **Tracker, an open-source Android app:** Kotlin and Compose, 90+ test files, static analysis in CI and signed APK releases.
 
-I'm a mobile engineer working across **Flutter** for cross-platform products and **native Android** with **Kotlin** and **Jetpack Compose**. I care about software that stays easy to change: clear architecture, well-defined boundaries, and code that the next engineer can read and trust.
+## Featured open source: Tracker
+
+**An offline-first Android app for workouts, body stats and progress photos.** No account and no internet permission: all data stays on the device.
+
+| Area | How it is built |
+| :-- | :-- |
+| **Architecture** | MVVM with unidirectional data flow: Compose → ViewModels (`StateFlow`) → repositories → Room |
+| **Resilience** | Every set is saved as it is logged, so a workout survives process death and reboots without a foreground service |
+| **Quality** | JUnit, Robolectric and Compose UI tests, device tests for database migrations, lint and detekt in CI |
+| **Performance** | Baseline Profile and startup benchmarks |
+| **Platform** | Health Connect, CameraX, Glance widget, PDF and Excel export, English and Arabic |
+
+[**Source code**](https://github.com/Aboud-KHalaf/Android-Tracker) · [**Website**](https://aboud-khalaf.github.io/Android-Tracker/) · [**Download APK**](https://github.com/Aboud-KHalaf/Android-Tracker/releases/latest)
+
+## Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>Mobile Engineering</b><br/>
-      <sub>Production apps with Flutter and native Android, from UI to data layer.</sub>
+      <a href="https://aboud-khalaf.github.io/projects/moatmat/"><img src="https://aboud-khalaf.github.io/assets/projects/moatmat.webp" width="100%" alt="Moatmat app screens" /></a>
+      <h3>Moatmat</h3>
+      <sub><b>Mobile Architect · Professional</b></sub>
+      <p>Learning platform for students, parents, teachers and admins, with exams graded by computer vision.</p>
+      <p><code>Flutter</code> <code>Supabase</code> <code>Edge Functions</code> <code>FCM</code> <code>OpenCV</code></p>
+      <a href="https://aboud-khalaf.github.io/projects/moatmat/"><b>Case study</b></a>
     </td>
     <td width="50%" valign="top">
-      <b>Software Architecture</b><br/>
-      <sub>MVVM, Clean Architecture, unidirectional data flow and modular design.</sub>
+      <a href="https://aboud-khalaf.github.io/projects/tatbeeqi/"><img src="https://aboud-khalaf.github.io/assets/projects/tatbeeqi.webp" width="100%" alt="Tatbeeqi app screens" /></a>
+      <h3>Tatbeeqi</h3>
+      <sub><b>Software Engineer · Personal</b></sub>
+      <p>University app where students teach each other through micro-lessons, with a Gemini assistant and row-level security.</p>
+      <p><code>Flutter</code> <code>BLoC</code> <code>PostgreSQL</code> <code>Gemini</code> <code>SQLite</code></p>
+      <a href="https://aboud-khalaf.github.io/projects/tatbeeqi/"><b>Case study</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>Modern Android UI</b><br/>
-      <sub>Declarative UI with Jetpack Compose and Material Design 3.</sub>
+      <a href="https://aboud-khalaf.github.io/projects/wamd/"><img src="https://aboud-khalaf.github.io/assets/projects/wamd.webp" width="100%" alt="Wamd app screens" /></a>
+      <h3>Wamd</h3>
+      <sub><b>Flutter Developer · Professional</b></sub>
+      <p>News app with nested categories, bookmarks, personalization and real-time breaking-news alerts.</p>
+      <p><code>Flutter</code> <code>REST APIs</code> <code>FCM</code></p>
+      <a href="https://play.google.com/store/apps/details?id=com.wamdsy.app"><b>Google Play</b></a> · <a href="https://aboud-khalaf.github.io/projects/wamd/"><b>Case study</b></a>
     </td>
     <td width="50%" valign="top">
-      <b>Performance & Quality</b><br/>
-      <sub>Profiling, optimization, testing and maintainable codebases.</sub>
+      <a href="https://aboud-khalaf.github.io/projects/prognosis/"><img src="https://aboud-khalaf.github.io/assets/projects/prognosis.webp" width="100%" alt="Prognosis app screens" /></a>
+      <h3>Prognosis</h3>
+      <sub><b>Mobile Architect · Professional</b></sub>
+      <p>The Moatmat platform adapted for medical faculties, with a reworked UI and workflows for lecturers and students.</p>
+      <p><code>Flutter</code> <code>Supabase</code> <code>Firebase</code> <code>FCM</code></p>
+      <a href="https://aboud-khalaf.github.io/projects/prognosis/"><b>Case study</b></a>
     </td>
   </tr>
 </table>
 
-<br/>
-## Tech Stack
+**More on GitHub:** [Mine Detection System](https://github.com/Aboud-KHalaf/Mine-Detection-System---Syria), for reporting explosive remnants of war in Syria · [Ketabk](https://github.com/Aboud-KHalaf/Ketabk), a book discovery app · [ETC Store](https://github.com/Aboud-KHalaf/ETC-Store), e-commerce on Firebase
 
-<table>
-  <tr>
-    <td width="150"><b>Languages</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="34" alt="Kotlin" title="Kotlin" />&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="34" alt="Dart" title="Dart" />&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="34" alt="C++" title="C++" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Native Android</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="34" alt="Android" title="Android" />&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" height="34" alt="Jetpack Compose" title="Jetpack Compose" />
-      <br/>
-      <img src="https://img.shields.io/badge/Coroutines_%26_Flow-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Coroutines & Flow" />
-      <img src="https://img.shields.io/badge/Hilt-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Hilt" />
-      <img src="https://img.shields.io/badge/Room-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="Room" />
-      <img src="https://img.shields.io/badge/Retrofit-48B983?style=flat-square&logo=square&logoColor=white" alt="Retrofit" />
-      <img src="https://img.shields.io/badge/Material_3-757575?style=flat-square&logo=materialdesign&logoColor=white" alt="Material 3" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Cross-Platform</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="34" alt="Flutter" title="Flutter" />
-      <br/>
-      <img src="https://img.shields.io/badge/Bloc_/_Cubit-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Bloc / Cubit" />
-      <img src="https://img.shields.io/badge/Dio-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dio" />
-      <img src="https://img.shields.io/badge/GetIt-0175C2?style=flat-square&logo=dart&logoColor=white" alt="GetIt" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Architecture</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/MVVM-2F81F7?style=flat-square" alt="MVVM" />
-      <img src="https://img.shields.io/badge/Clean_Architecture-2F81F7?style=flat-square" alt="Clean Architecture" />
-      <img src="https://img.shields.io/badge/Unidirectional_Data_Flow-2F81F7?style=flat-square" alt="UDF" />
-      <img src="https://img.shields.io/badge/Modularization-2F81F7?style=flat-square" alt="Modularization" />
-      <img src="https://img.shields.io/badge/SOLID-2F81F7?style=flat-square" alt="SOLID" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Backend & Data</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="34" alt="Supabase" title="Supabase" />&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="34" alt="Firebase" title="Firebase" />&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="34" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="34" alt="SQLite" title="SQLite" />
-      <br/>
-      <img src="https://img.shields.io/badge/REST_APIs-555555?style=flat-square" alt="REST APIs" />
-      <img src="https://img.shields.io/badge/Offline--First-555555?style=flat-square" alt="Offline-First" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Testing</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit" />
-      <img src="https://img.shields.io/badge/MockK-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="MockK" />
-      <img src="https://img.shields.io/badge/flutter__test-02569B?style=flat-square&logo=flutter&logoColor=white" alt="flutter_test" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="34" alt="Android Studio" title="Android Studio" />&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-original.svg" height="34" alt="Gradle" title="Gradle" />&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="34" alt="Git" title="Git" />&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="34" alt="Figma" title="Figma" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-## Engineering Principles
-
-- **Simplicity first** — the simplest solution that fully meets the requirements.
-- **Separation of concerns** — UI renders state, ViewModels coordinate, the data layer owns the data.
-- **Readable over clever** — clear naming, small focused units, no premature abstraction.
-- **Verified changes** — tests for business logic, small focused commits, review before merge.
-
-<br/>
-
-## GitHub Activity
+## Tech stack
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aboud-KHalaf&show_icons=true&hide_border=true&bg_color=00000000&title_color=2F81F7&icon_color=2F81F7&text_color=7D8590&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aboud-KHalaf&layout=compact&hide_border=true&bg_color=00000000&title_color=2F81F7&text_color=7D8590&langs_count=6" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,dart,flutter,androidstudio,supabase,firebase,postgres,sqlite,gradle,git,figma,cpp&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=kotlin,dart,flutter,androidstudio,supabase,firebase,postgres,sqlite,gradle,git,figma,cpp&theme=light" alt="Kotlin, Dart, Flutter, Android Studio, Supabase, Firebase, PostgreSQL, SQLite, Gradle, Git, Figma, C++" />
+  </picture>
 </div>
 
-<br/>
+| Area | Tools and practices |
+| :-- | :-- |
+| **Native Android** | Kotlin, Jetpack Compose, Material 3, Coroutines and Flow, Room, Hilt, Retrofit |
+| **Flutter** | Dart, Bloc / Cubit, Dio, GetIt, Hive |
+| **Backend and data** | Supabase (Edge Functions, Realtime, RLS), Firebase, PostgreSQL, SQLite, REST APIs |
+| **Architecture** | Clean Architecture, MVVM, unidirectional data flow, modularization, offline-first |
+| **Testing and CI** | JUnit, MockK, Robolectric, Compose UI tests, flutter_test, detekt, GitHub Actions |
 
-## Problem Solving
+## Writing
 
-Regular practice in algorithms and data structures through competitive programming.
+- [Building Scalable Notifications, Part 1: database design](https://medium.com/@aboud-khalaf/building-scalable-notifications-a-journey-to-the-perfect-database-design-part-1-a7818edad0ba) and [Part 2: bringing the database to life](https://medium.com/@aboud-khalaf/building-scalable-notifications-bringing-the-database-to-life-part-2-60a6503c254a)
+- [The Midnight Migration: safer production pushes with Supabase Branching](https://medium.com/@aboud-khalaf/the-midnight-migration-how-i-stopped-fearing-the-push-to-prod-with-supabase-branching-5c3bf03f006d)
+- [Dart Performance: StringBuffer vs string concatenation](https://medium.com/@aboud-khalaf/dart-performance-why-stringbuffer-is-100x-faster-than-string-concatenation-99064c9c573e)
 
-<p>
-  <a href="https://leetcode.com/u/_ABOUD/"><img src="https://img.shields.io/badge/LeetCode-_ABOUD-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-  <a href="https://codeforces.com/profile/_ABOUD"><img src="https://img.shields.io/badge/Codeforces-_ABOUD-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-  <a href="https://www.hackerrank.com/profile/aboudkalaf10"><img src="https://img.shields.io/badge/HackerRank-aboudkalaf10-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
-</p>
+## Problem solving
 
-<br/>
+I practice algorithms and data structures on [LeetCode](https://leetcode.com/u/_ABOUD/), [Codeforces](https://codeforces.com/profile/_ABOUD) and [HackerRank](https://www.hackerrank.com/profile/aboudkalaf10).
+
+---
 
 <div align="center">
-  <sub>Open to collaboration and mobile engineering opportunities — feel free to reach out.</sub>
+
+**Have a mobile product in mind, or a role on your team?** [Send me an email](mailto:aboud.khalaf.eng@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/aboud-khalaf-526675388).
+
 </div>
