@@ -49,12 +49,12 @@ From the first pixel to the Postgres schema behind it. Based in Damascus, open t
 
 ## Tech stack
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,dart,flutter,androidstudio,supabase,firebase,postgres,sqlite,gradle,githubactions,figma,cpp&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=kotlin,dart,flutter,androidstudio,supabase,firebase,postgres,sqlite,gradle,githubactions,figma,cpp&theme=light" alt="Kotlin, Dart, Flutter, Android Studio, Supabase, Firebase, PostgreSQL, SQLite, Gradle, GitHub Actions, Figma, C++" />
-  </picture>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aboud-KHalaf/Aboud-KHalaf/main/assets/stack-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Aboud-KHalaf/Aboud-KHalaf/main/assets/stack-light.svg" width="100%" alt="Mobile: Kotlin, Jetpack Compose, Flutter, Dart. Backend and data: Supabase, Firebase, PostgreSQL, SQLite. Build and ship: Android Studio, Gradle, Git, GitHub Actions. Design and fundamentals: Figma, C++, Postman, GitHub." />
+</picture>
+
+**Libraries:** Coroutines and Flow, Room, Hilt, Material 3, Bloc / Cubit, Dio, GetIt, Hive
 
 ## I write about it too
 
